@@ -1,0 +1,7 @@
+12/13/2026-18:00:58.843430  [**] [1:1000001:1] LOCAL ICMP Traffic Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.2:0
+12/13/2026-18:00:58.844066  [**] [1:1000001:1] LOCAL ICMP Traffic Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.2:0 -> 10.0.2.15:0
+12/13/2026-18:05:43.424282  [**] [1:1000002:1] Possible TCP Port Scan Detected [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:42181 -> 10.0.2.2:53
+12/13/2026-18:12:51.231993  [**] [1:1000001:1] LOCAL ICMP Traffic Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.2:11 -> 10.0.2.15:0
+12/13/2026-18:12:51.392696  [**] [1:1000001:1] LOCAL ICMP Traffic Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.2:11 -> 10.0.2.15:0
+12/13/2026-18:12:51.706634  [**] [1:1000001:1] LOCAL ICMP Traffic Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.2:11 -> 10.0.2.15:0
+12/13/2026-18:12:52.232350  [**] [1:1000001:1] LOCAL ICMP Traffic Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.2:11 -> 10.0.2.15:0
